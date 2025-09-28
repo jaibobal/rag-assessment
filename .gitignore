@@ -1,0 +1,9 @@
+# Ignore raw and processed datasets
+data/raw/
+data/processed/
+
+# Ignore Chroma DB
+chroma_db/
+
+# Ignore venv
+.venv/
