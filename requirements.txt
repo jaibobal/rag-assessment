@@ -1,0 +1,8 @@
+python-dotenv
+tqdm
+datasets
+sentence-transformers
+chromadb
+requests
+fastapi
+uvicorn
